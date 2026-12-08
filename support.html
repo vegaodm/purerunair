@@ -42,7 +42,7 @@
 <body>
 
 <h1>Support</h1>
-<p class="meta">PureRunAir &middot; Version 1.1.8 &middot; iPhone only &middot; Requires iOS 16.2 or later</p>
+<p class="meta">PureRunAir &middot; Version 1.1.9 &middot; iPhone only &middot; Requires iOS 16.2 or later</p>
 
 <p>
 PureRunAir is a minimalist running tracker. It records your route using GPS, computes distance, pace and
@@ -117,6 +117,15 @@ To help us resolve issues quickly, please include:</p>
 </div>
 
 <div class="qa">
+  <p class="q">What does the GPS indicator mean?</p>
+  <p>The dot in the header follows the accuracy iOS reports for the current fix, and the number beside it
+  is that reading (for example ±14 m): green at 15 m or better, yellow from 15&ndash;50 m, red when there is
+  no usable fix. A yellow dot still records — the 50 m limit decides which fixes are written to the run,
+  not which readings may appear on screen. Long-press the indicator to ask iOS for a fresh fix; the number
+  clears when you stop a run. The accuracy reading is shown only and is not stored in exported GPX files.</p>
+</div>
+
+<div class="qa">
   <p class="q">Why does the app ask for Motion &amp; Fitness access?</p>
   <p>For the barometer. Elevation from GPS alone jumps by several metres between samples, so PureRunAir
   pairs the barometric pressure sensor with your position: the GPS fixes set the altitude you start at,
@@ -183,7 +192,17 @@ To help us resolve issues quickly, please include:</p>
   <p>Email <a href="mailto:vegaodm@outlook.com">vegaodm@outlook.com</a> and we'll get back to you.</p>
 </div>
 
-<h2>What's new in 1.1.8</h2>
+<h2>What's new in 1.1.9</h2>
+<ul>
+  <li>The GPS indicator now shows the accuracy iOS reports for the current fix (for example ±14 m), so a
+      yellow dot has a number behind it.</li>
+  <li>“Good” starts at 15 m instead of 10 m. The 50 m recording limit is unchanged, so distance, pace and
+      elevation are unaffected.</li>
+  <li>Long-pressing the indicator refreshes the dot and number even when no run is recording; the number
+      clears when you stop a run.</li>
+</ul>
+
+<h2>What's new in 1.1.8 (previous release)</h2>
 <ul>
   <li>The run detail elevation chart is rebuilt: a smoothed line with elevation and distance axes, and the
       highest and lowest points marked.</li>
@@ -193,7 +212,7 @@ To help us resolve issues quickly, please include:</p>
   <li>Switching between kilometres and miles updates the chart's distance grid immediately.</li>
 </ul>
 
-<h2>What's new in 1.1.7 (previous release)</h2>
+<h2>What's new in 1.1.7 (older release)</h2>
 <ul>
   <li>A failed share or export now explains what went wrong instead of appearing to do nothing.</li>
   <li>PureRunAir warns you when the last run could not be fully saved to the device, instead of losing
@@ -227,7 +246,7 @@ To help us resolve issues quickly, please include:</p>
 </ul>
 
 <div class="footer">
-PureRunAir &middot; Version 1.1.8 &middot;<br>
+PureRunAir &middot; Version 1.1.9 &middot;<br>
 <a href="index.html">Privacy Policy</a>
 </div>
 
